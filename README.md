@@ -81,6 +81,13 @@ JANASEVA provides general information and guidance. It is not a substitute for p
 ## 👨‍💻 Developer
 
 **Tarun Teja Reddy**
+## 📸 Application Screenshots
+
+### Homepage
+![JANASEVA Homepage](screenshots/homepage.png)
+
+### AI Chatbot Response
+![JANASEVA Chatbot](screenshots/chatbot-response.png)
 
 GitHub: https://github.com/taruntejareddyklv
 
