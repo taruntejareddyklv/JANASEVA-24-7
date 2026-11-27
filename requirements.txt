@@ -1,0 +1,9 @@
+gradio>=5.0
+google-genai
+folium
+osmnx
+pymupdf
+pandas
+plotly
+tabulate
+requests
